@@ -1,4 +1,4 @@
-# -home-office-structured-cabling-lab
+# -Houston Home-office-structured-cabling-lab
 A Cisco Packet Tracer lab focused on home office structured cabling, physical network infrastructure, and network connectivity.
 Project Objectives
 - Understand structured cabling principles.
